@@ -45,7 +45,7 @@ React 19 · React Router 7 · TypeScript (strict) · Vite 8 · Vitest + React Te
 ## Installation
 
 ```bash
-git clone <your-repo-url> movieverse
+git clone https://github.com/WAHIB-EL-KHADIRI/movieverse.git
 cd movieverse
 npm install
 cp .env.example .env      # Windows PowerShell: Copy-Item .env.example .env
